@@ -1,0 +1,386 @@
+/* ===================== BASE ===================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background-color: #f4f7f6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* ===================== HEADER ===================== */
+header {
+    text-align: center;
+    border-bottom: 3px solid #2c3e50;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #34495e;
+    font-weight: bold;
+}
+
+header ul {
+    list-style: none;
+    padding: 0;
+}
+
+header li {
+    display: inline;
+    margin: 0 15px;
+}
+
+/* ===================== SECTIONS ===================== */
+section {
+    background: #fff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+h2 {
+    color: #2980b9;
+    border-bottom: 1px solid #ecf0f1;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===================== THEME BUTTON ===================== */
+#themeToggle {
+    background: #2c3e50;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+}
+
+#themeToggle:hover {
+    background: #3d5166;
+}
+
+/* ===================== COMMENTS ===================== */
+.comment-card {
+    border: 1px solid #ecf0f1;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    transition: border-color 0.2s;
+}
+
+.comment-card:hover {
+    border-color: #aed6f1;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.comment-header strong {
+    color: #2c3e50;
+    font-size: 0.95rem;
+}
+
+.comment-header a {
+    font-size: 0.8rem;
+    color: #2980b9;
+}
+
+.comment-card p {
+    color: #555;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.loading-text {
+    color: #999;
+    font-style: italic;
+}
+
+.error-text {
+    color: #e74c3c;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    margin-top: 50px;
+}
+
+.sys-info {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 16px;
+    text-align: left;
+}
+
+.sys-info-title {
+    font-weight: bold;
+    color: #555;
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+}
+
+.sys-row {
+    display: flex;
+    gap: 12px;
+    font-size: 0.8rem;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+}
+
+.sys-key {
+    font-weight: 600;
+    color: #555;
+    min-width: 150px;
+}
+
+.sys-val {
+    color: #777;
+    word-break: break-all;
+}
+
+/* ===================== MODAL ===================== */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modal-overlay.hidden {
+    display: none;
+}
+
+.modal {
+    background: #fff;
+    border-radius: 12px;
+    padding: 36px;
+    width: 100%;
+    max-width: 460px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.modal h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    border: none;
+    padding: 0;
+    font-size: 1.4rem;
+}
+
+.modal-subtitle {
+    color: #999;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.modal-close:hover {
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 9px 12px;
+    font-size: 0.9rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2980b9;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.btn-submit {
+    width: 100%;
+    background: #2980b9;
+    color: #fff;
+    border: none;
+    padding: 11px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background: #1a6fa0;
+}
+
+/* ===================== DARK MODE ===================== */
+body.dark-mode {
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+body.dark-mode header {
+    border-bottom-color: #334155;
+}
+
+body.dark-mode header h1 {
+    color: #e2e8f0;
+}
+
+body.dark-mode header p {
+    color: #94a3b8;
+}
+
+body.dark-mode section {
+    background: #1e293b;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+body.dark-mode h2 {
+    color: #60a5fa;
+    border-bottom-color: #334155;
+}
+
+body.dark-mode h3 {
+    color: #cbd5e1;
+}
+
+body.dark-mode p,
+body.dark-mode li {
+    color: #94a3b8;
+}
+
+body.dark-mode .comment-card {
+    border-color: #334155;
+}
+
+body.dark-mode .comment-card:hover {
+    border-color: #3b82f6;
+}
+
+body.dark-mode .comment-header strong {
+    color: #e2e8f0;
+}
+
+body.dark-mode footer {
+    color: #64748b;
+}
+
+body.dark-mode .sys-info {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+body.dark-mode .sys-key {
+    color: #94a3b8;
+}
+
+body.dark-mode .sys-val {
+    color: #64748b;
+}
+
+body.dark-mode .modal {
+    background: #1e293b;
+}
+
+body.dark-mode .modal h2 {
+    color: #e2e8f0;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+    background: #0f172a;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+body.dark-mode .form-group label {
+    color: #94a3b8;
+}

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Владислав Кудь</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ================================================
+         Завдання 4: Кнопка перемикання теми
+         ================================================ -->
+    <header>
+        <div class="header-top">
+            <h1>Владислав Кудь</h1>
+            <button id="themeToggle" onclick="toggleTheme()">🌙 Нічний режим</button>
+        </div>
+        <p>Фахівець з інформаційних технологій | SOC Analyst | Спеціаліст з кібербезпеки</p>
+        <ul>
+            <li>Місце проживання: Львів, Україна</li>
+            <li>Email: vladyslav.kud@example.com</li>
+        </ul>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Професійний профіль</h2>
+            <p>
+                Досвідчений IT-спеціаліст з глибоким розумінням адміністрування серверних систем та мережевої
+                інфраструктури. Останнім часом активно розвиваюся в напрямку кібербезпеки та моніторингу безпеки (SOC).
+                Маю практичний досвід роботи з віртуалізацією, криптографічним захистом та пошуком вразливостей.
+            </p>
+        </section>
+
+        <section>
+            <h2>Досвід роботи</h2>
+            <article>
+                <h3>Компанія "SD"</h3>
+                <p><strong>Посада:</strong> IT-спеціаліст, SOC Analyst (trainee/junior), помічник спеціаліста з КБ</p>
+                <p><em>Період: Теперішній час</em></p>
+                <ul>
+                    <li>Моніторинг інцидентів безпеки та виконання обов'язків у межах SOC.</li>
+                    <li>Підтримка та забезпечення кібербезпеки підприємства.</li>
+                    <li>Адміністрування та оновлення критичної інфраструктури (vCenter Server 7.0.2 → 7.0.3t).</li>
+                    <li>Діагностика та усунення несправностей серверного обладнання (Kernel-Power errors, EDAN MFM CMS).</li>
+                    <li>Налаштування та керування середовищами віртуалізації VMware.</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- ================================================
+             Завдання 2: Відгуки з JSONPlaceholder (fetch)
+             ================================================ -->
+        <section>
+            <h2>Відгуки роботодавців</h2>
+            <div id="comments-container">
+                <p class="loading-text">Завантаження відгуків...</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Технічні навички</h2>
+            <ul>
+                <li><strong>Кібербезпека:</strong> Web Security Academy (PortSwigger), Reflected XSS, тестування вразливостей.</li>
+                <li><strong>Криптографія:</strong> PGP (генерація ключів, обмін, шифрування повідомлень).</li>
+                <li><strong>Системне адміністрування:</strong> VMware vCenter, Windows Server, Linux.</li>
+                <li><strong>Програмування:</strong> Python для автоматизації завдань.</li>
+                <li><strong>Мережі:</strong> Мережеві протоколи та архітектура процесорів.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Освіта та самоосвіта</h2>
+            <ul>
+                <li>Вивчення стандартів з охорони праці (Labor Protection).</li>
+                <li>Практичні роботи з Web Security та Penetration Testing.</li>
+                <li>Курси з адміністрування серверних систем та кібербезпеки.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Додаткова інформація</h2>
+            <p><strong>Захоплення:</strong> Автомобільна тематика (технічне обслуговування та модифікація авто), редагування фотографій.</p>
+        </section>
+
+    </main>
+
+    <!-- ================================================
+         Завдання 1: Системна інформація у футері
+         ================================================ -->
+    <footer>
+        <p>Створено для професійного використання у 2026 році.</p>
+        <div id="sys-info" class="sys-info">
+            <p class="sys-info-title">🖥 Системна інформація</p>
+            <div id="sys-info-content"></div>
+        </div>
+    </footer>
+
+    <!-- ================================================
+         Завдання 3: Модальне вікно форми зворотнього зв'язку
+         ================================================ -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <h2>Зв'яжіться зі мною</h2>
+            <p class="modal-subtitle">Заповніть форму і я відповім якнайшвидше.</p>
+
+            <form action="https://formspree.io/f/mykozanv" method="POST">
+                <div class="form-group">
+                    <label for="name">Ім'я</label>
+                    <input type="text" id="name" name="name" placeholder="Ваше ім'я" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Номер телефону</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+380XXXXXXXXX">
+                </div>
+                <div class="form-group">
+                    <label for="message">Повідомлення</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Ваше повідомлення..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Відправити</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // ================================================
+        // Завдання 1: localStorage — системна інформація
+        // ================================================
+        function saveAndShowSysInfo() {
+            const info = {
+                userAgent: navigator.userAgent,
+                platform: navigator.platform,
+                language: navigator.language,
+                cookiesEnabled: navigator.cookieEnabled,
+                screenResolution: screen.width + 'x' + screen.height,
+                onLine: navigator.onLine
+            };
+
+            localStorage.setItem('sysInfo', JSON.stringify(info));
+
+            const stored = JSON.parse(localStorage.getItem('sysInfo'));
+            const container = document.getElementById('sys-info-content');
+
+            container.innerHTML = Object.entries(stored).map(([key, value]) =>
+                `<div class="sys-row"><span class="sys-key">${key}:</span><span class="sys-val">${value}</span></div>`
+            ).join('');
+        }
+
+        saveAndShowSysInfo();
+
+
+        // ================================================
+        // Завдання 2: Fetch — відгуки з JSONPlaceholder
+        // ================================================
+        fetch('https://jsonplaceholder.typicode.com/posts/7/comments')
+            .then(function(response) {
+                return response.json();
+            })
+            .then(function(comments) {
+                const container = document.getElementById('comments-container');
+                container.innerHTML = comments.map(function(comment) {
+                    return `
+                        <div class="comment-card">
+                            <div class="comment-header">
+                                <strong>${comment.name}</strong>
+                                <a href="mailto:${comment.email}">${comment.email}</a>
+                            </div>
+                            <p>${comment.body}</p>
+                        </div>
+                    `;
+                }).join('');
+            })
+            .catch(function(error) {
+                document.getElementById('comments-container').innerHTML =
+                    '<p class="error-text">Не вдалося завантажити відгуки.</p>';
+                console.error('Error:', error);
+            });
+
+
+        // ================================================
+        // Завдання 3: Модальне вікно через 1 хвилину
+        // ================================================
+        function openModal() {
+            document.getElementById('modal-overlay').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('modal-overlay').classList.add('hidden');
+        }
+
+        setTimeout(function() {
+            openModal();
+        }, 60000); // 60000 мс = 1 хвилина
+
+        // Закрити модалку при кліку на фон
+        document.getElementById('modal-overlay').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+
+
+        // ================================================
+        // Завдання 4: День/ніч — автоматично + вручну
+        // ================================================
+        function applyTheme(theme) {
+            if (theme === 'dark') {
+                document.body.classList.add('dark-mode');
+                document.getElementById('themeToggle').textContent = '☀️ Денний режим';
+            } else {
+                document.body.classList.remove('dark-mode');
+                document.getElementById('themeToggle').textContent = '🌙 Нічний режим';
+            }
+            localStorage.setItem('theme', theme);
+        }
+
+        function toggleTheme() {
+            const current = document.body.classList.contains('dark-mode') ? 'dark' : 'light';
+            applyTheme(current === 'dark' ? 'light' : 'dark');
+        }
+
+        // Автоматичне визначення теми при завантаженні
+        (function() {
+            const hour = new Date().getHours();
+            const autoTheme = (hour >= 7 && hour < 21) ? 'light' : 'dark';
+            applyTheme(autoTheme);
+        })();
+    </script>
+
+</body>
+</html>
